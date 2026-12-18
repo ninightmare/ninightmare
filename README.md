@@ -4,7 +4,7 @@
 <p align="center">   
 <b> "only in my darkest moments, can i see the light?" - this december・ricky montgomery
 <p align="center">
-<img src="https://64.media.tumblr.com/25dd43a201f5ae60766d3c2597c1a862/77e244c4ce137950-37/s100x200/9ec1a9e554c25ca426a3c61448e6e908edbf3804.pnj">
+<img src="https://64.media.tumblr.com/358a39268087c0b5f92dc827e9b12979/e3266ba45d171e47-83/s400x600/4ffb109edd93d1b2bee60d6e82d107591d360a2e.pnj">
 <p align="center">   
 <b>lotus </b> or sophi ♡ she/they ♡ 18+ 
   <br><br>  
