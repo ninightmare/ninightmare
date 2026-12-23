@@ -2,7 +2,7 @@
 <p align="center">
 <b> ˗ˏˋ   ( ˶ˆᗜˆ˵ ) ⁠   
 <p align="center">   
-<b> "only in my darkest moments, can i see the light?" - this december・ricky montgomery
+<b> "cause, i'm pretty when i cry" - pretty when you cry・lana del rey
 <p align="center">
 <img src="https://64.media.tumblr.com/18322287d8721fe72191a04cce7567f9/243b966a8f38f73c-f9/s640x960/0a27b462af943cc8208db217103dee8fbc40d56a.pnj">
 <p align="center">   
